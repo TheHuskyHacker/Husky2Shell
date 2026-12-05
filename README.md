@@ -7,6 +7,12 @@
 
 <p align="center">The Husky Hacker's Definitive *2Shell Exploit Framework</p>
 
+
+
+https://github.com/user-attachments/assets/e8b43acd-0b9f-49f6-9da5-e1e2811bdf7a
+
+
+
 <p align="center">
   <b>PowerShell</b> | <b>Bash</b> | <b>100% Comedy</b> | <b>0% Actual Exploitation</b> | <b>47 Treats Earned</b>
 </p>
