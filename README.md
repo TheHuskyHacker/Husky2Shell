@@ -1,15 +1,9 @@
-<p align="center">
-  <img src="https://img.shields.io/badge/version-v4.20.69-blue?style=for-the-badge" alt="Version"/>
-  <img src="https://img.shields.io/badge/shells-ALL%20OF%20THEM-green?style=for-the-badge" alt="Shells"/>
-  <img src="https://img.shields.io/badge/good%20boy-CONFIRMED-brightgreen?style=for-the-badge" alt="Good Boy"/>
-  <img src="https://img.shields.io/badge/fur%20coverage-100%25-orange?style=for-the-badge" alt="Fur"/>
-  <img src="https://img.shields.io/badge/coffee%20status-CRITICAL-red?style=for-the-badge" alt="Coffee"/>
-  <img src="https://img.shields.io/badge/benson-FURIOUS-red?style=for-the-badge" alt="Benson"/>
-</p>
 
-<h1 align="center">🐺 husky2shell 🐺</h1>
+<h1 align="center"> husky2shell </h1>
 
-<h3 align="center"><i>"Every vulnerability leads to shell. Every shell leads to treats."</i></h3>
+<h3 align="center"><i>"This is how you make a PoC for 2shell anything!"</i></h3>
+<img width="1920" height="1080" alt="Husky2shell Failed Desktop Wallpaper" src="https://github.com/user-attachments/assets/fc4a2ad5-cf05-449f-91ce-aa7e2f06b83a" />
+
 
 <p align="center">The Husky Hacker's Definitive *2Shell Exploit Framework</p>
 
