@@ -1,7 +1,7 @@
 
 <h1 align="center"> husky2shell </h1>
 
-<h3 align="center"><i>"This is how you make a PoC for 2shell anything!"</i></h3>
+<h3 align="center"><i>"Husky2Shell! It's so good that it's pointless!"</i></h3>
 <img width="1920" height="1080" alt="Husky2shell Failed Desktop Wallpaper" src="https://github.com/user-attachments/assets/fc4a2ad5-cf05-449f-91ce-aa7e2f06b83a" />
 
 
